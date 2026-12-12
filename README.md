@@ -16,7 +16,7 @@ conda activate sair-hdp
 python -m pip install numpy==1.26.4 pandas==1.5.3 scipy==1.13.1 scikit-learn==1.6.1 imbalanced-learn==0.12.4 joblib==1.5.3 threadpoolctl==3.6.0
 ```
 
-For an existing Python 3.9 environment, run the pip command above. Training runs on CPU and does not need CUDA or PyTorch. The experiment runner checks all dataset hashes against `data/manifest.csv` before fitting.
+For an existing Python 3.9 environment, run the pip command above.The experiment runner checks all dataset hashes against `data/manifest.csv` before fitting.
 
 ## Run an experiment
 
