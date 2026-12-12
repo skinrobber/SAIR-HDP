@@ -1,0 +1,481 @@
+method,target,seed,execution
+SAIR-HDP,NASA/KC1,11,reuse_exact_inputs
+No source head samples,NASA/KC1,11,reuse_exact_inputs
+No target head samples,NASA/KC1,11,reuse_exact_inputs
+Logistic boundary,NASA/KC1,11,reuse_exact_inputs
+SAIR-HDP,NASA/KC1,29,reuse_exact_inputs
+No source head samples,NASA/KC1,29,reuse_exact_inputs
+No target head samples,NASA/KC1,29,reuse_exact_inputs
+Logistic boundary,NASA/KC1,29,reuse_exact_inputs
+SAIR-HDP,NASA/KC1,42,reuse_exact_inputs
+No source head samples,NASA/KC1,42,reuse_exact_inputs
+No target head samples,NASA/KC1,42,reuse_exact_inputs
+Logistic boundary,NASA/KC1,42,reuse_exact_inputs
+SAIR-HDP,PROMISE/log4j-1.2,11,reuse_exact_inputs
+No source head samples,PROMISE/log4j-1.2,11,reuse_exact_inputs
+No target head samples,PROMISE/log4j-1.2,11,reuse_exact_inputs
+Logistic boundary,PROMISE/log4j-1.2,11,reuse_exact_inputs
+SAIR-HDP,PROMISE/log4j-1.2,29,reuse_exact_inputs
+No source head samples,PROMISE/log4j-1.2,29,reuse_exact_inputs
+No target head samples,PROMISE/log4j-1.2,29,reuse_exact_inputs
+Logistic boundary,PROMISE/log4j-1.2,29,reuse_exact_inputs
+SAIR-HDP,PROMISE/log4j-1.2,42,reuse_exact_inputs
+No source head samples,PROMISE/log4j-1.2,42,reuse_exact_inputs
+No target head samples,PROMISE/log4j-1.2,42,reuse_exact_inputs
+Logistic boundary,PROMISE/log4j-1.2,42,reuse_exact_inputs
+SAIR-HDP,PROMISE/lucene-2.4,11,reuse_exact_inputs
+No source head samples,PROMISE/lucene-2.4,11,reuse_exact_inputs
+No target head samples,PROMISE/lucene-2.4,11,reuse_exact_inputs
+Logistic boundary,PROMISE/lucene-2.4,11,reuse_exact_inputs
+SAIR-HDP,PROMISE/lucene-2.4,29,reuse_exact_inputs
+No source head samples,PROMISE/lucene-2.4,29,reuse_exact_inputs
+No target head samples,PROMISE/lucene-2.4,29,reuse_exact_inputs
+Logistic boundary,PROMISE/lucene-2.4,29,reuse_exact_inputs
+SAIR-HDP,PROMISE/lucene-2.4,42,reuse_exact_inputs
+No source head samples,PROMISE/lucene-2.4,42,reuse_exact_inputs
+No target head samples,PROMISE/lucene-2.4,42,reuse_exact_inputs
+Logistic boundary,PROMISE/lucene-2.4,42,reuse_exact_inputs
+SAIR-HDP,PROMISE/poi-3.0,11,reuse_exact_inputs
+No source head samples,PROMISE/poi-3.0,11,reuse_exact_inputs
+No target head samples,PROMISE/poi-3.0,11,reuse_exact_inputs
+Logistic boundary,PROMISE/poi-3.0,11,reuse_exact_inputs
+SAIR-HDP,PROMISE/poi-3.0,29,reuse_exact_inputs
+No source head samples,PROMISE/poi-3.0,29,reuse_exact_inputs
+No target head samples,PROMISE/poi-3.0,29,reuse_exact_inputs
+Logistic boundary,PROMISE/poi-3.0,29,reuse_exact_inputs
+SAIR-HDP,PROMISE/poi-3.0,42,reuse_exact_inputs
+No source head samples,PROMISE/poi-3.0,42,reuse_exact_inputs
+No target head samples,PROMISE/poi-3.0,42,reuse_exact_inputs
+Logistic boundary,PROMISE/poi-3.0,42,reuse_exact_inputs
+SAIR-HDP,PROMISE/velocity-1.4,11,reuse_exact_inputs
+No source head samples,PROMISE/velocity-1.4,11,reuse_exact_inputs
+No target head samples,PROMISE/velocity-1.4,11,reuse_exact_inputs
+Logistic boundary,PROMISE/velocity-1.4,11,reuse_exact_inputs
+SAIR-HDP,PROMISE/velocity-1.4,29,reuse_exact_inputs
+No source head samples,PROMISE/velocity-1.4,29,reuse_exact_inputs
+No target head samples,PROMISE/velocity-1.4,29,reuse_exact_inputs
+Logistic boundary,PROMISE/velocity-1.4,29,reuse_exact_inputs
+SAIR-HDP,PROMISE/velocity-1.4,42,reuse_exact_inputs
+No source head samples,PROMISE/velocity-1.4,42,reuse_exact_inputs
+No target head samples,PROMISE/velocity-1.4,42,reuse_exact_inputs
+Logistic boundary,PROMISE/velocity-1.4,42,reuse_exact_inputs
+SAIR-HDP,PROMISE/xerces-1.2,11,reuse_exact_inputs
+No source head samples,PROMISE/xerces-1.2,11,reuse_exact_inputs
+No target head samples,PROMISE/xerces-1.2,11,reuse_exact_inputs
+Logistic boundary,PROMISE/xerces-1.2,11,reuse_exact_inputs
+SAIR-HDP,PROMISE/xerces-1.2,29,reuse_exact_inputs
+No source head samples,PROMISE/xerces-1.2,29,reuse_exact_inputs
+No target head samples,PROMISE/xerces-1.2,29,reuse_exact_inputs
+Logistic boundary,PROMISE/xerces-1.2,29,reuse_exact_inputs
+SAIR-HDP,PROMISE/xerces-1.2,42,reuse_exact_inputs
+No source head samples,PROMISE/xerces-1.2,42,reuse_exact_inputs
+No target head samples,PROMISE/xerces-1.2,42,reuse_exact_inputs
+Logistic boundary,PROMISE/xerces-1.2,42,reuse_exact_inputs
+No source head samples,AEEEM/EQ,11,rerun
+SAIR-HDP,AEEEM/EQ,11,rerun
+No target head samples,AEEEM/EQ,11,rerun
+No source head samples,AEEEM/EQ,29,rerun
+SAIR-HDP,AEEEM/EQ,29,rerun
+Logistic boundary,AEEEM/EQ,11,rerun
+No target head samples,AEEEM/EQ,29,rerun
+No source head samples,AEEEM/EQ,42,rerun
+SAIR-HDP,AEEEM/EQ,42,rerun
+No target head samples,AEEEM/EQ,42,rerun
+No source head samples,AEEEM/JDT,11,rerun
+SAIR-HDP,AEEEM/JDT,11,rerun
+Logistic boundary,AEEEM/EQ,42,rerun
+Logistic boundary,AEEEM/EQ,29,rerun
+No target head samples,AEEEM/JDT,11,rerun
+No source head samples,AEEEM/JDT,29,rerun
+SAIR-HDP,AEEEM/JDT,29,rerun
+Logistic boundary,AEEEM/JDT,11,rerun
+No target head samples,AEEEM/JDT,29,rerun
+No source head samples,AEEEM/JDT,42,rerun
+SAIR-HDP,AEEEM/JDT,42,rerun
+No target head samples,AEEEM/JDT,42,rerun
+Logistic boundary,AEEEM/JDT,29,rerun
+No source head samples,AEEEM/Lucene,11,rerun
+SAIR-HDP,AEEEM/Lucene,11,rerun
+Logistic boundary,AEEEM/JDT,42,rerun
+No target head samples,AEEEM/Lucene,11,rerun
+Logistic boundary,AEEEM/Lucene,11,rerun
+No source head samples,AEEEM/Lucene,29,rerun
+SAIR-HDP,AEEEM/Lucene,29,rerun
+No target head samples,AEEEM/Lucene,29,rerun
+No source head samples,AEEEM/Lucene,42,rerun
+Logistic boundary,AEEEM/Lucene,29,rerun
+SAIR-HDP,AEEEM/Lucene,42,rerun
+No target head samples,AEEEM/Lucene,42,rerun
+Logistic boundary,AEEEM/Lucene,42,rerun
+No source head samples,AEEEM/Mylyn,11,rerun
+SAIR-HDP,AEEEM/Mylyn,11,rerun
+No target head samples,AEEEM/Mylyn,11,rerun
+No source head samples,AEEEM/Mylyn,29,rerun
+Logistic boundary,AEEEM/Mylyn,11,rerun
+SAIR-HDP,AEEEM/Mylyn,29,rerun
+No target head samples,AEEEM/Mylyn,29,rerun
+Logistic boundary,AEEEM/Mylyn,29,rerun
+No source head samples,AEEEM/Mylyn,42,rerun
+SAIR-HDP,AEEEM/Mylyn,42,rerun
+No target head samples,AEEEM/Mylyn,42,rerun
+No source head samples,AEEEM/PDE,11,rerun
+Logistic boundary,AEEEM/Mylyn,42,rerun
+SAIR-HDP,AEEEM/PDE,11,rerun
+No target head samples,AEEEM/PDE,11,rerun
+Logistic boundary,AEEEM/PDE,11,rerun
+No source head samples,AEEEM/PDE,29,rerun
+SAIR-HDP,AEEEM/PDE,29,rerun
+No target head samples,AEEEM/PDE,29,rerun
+Logistic boundary,AEEEM/PDE,29,rerun
+No source head samples,AEEEM/PDE,42,rerun
+SAIR-HDP,AEEEM/PDE,42,rerun
+No target head samples,AEEEM/PDE,42,rerun
+Logistic boundary,AEEEM/PDE,42,rerun
+No source head samples,NASA/cm1,11,rerun
+SAIR-HDP,NASA/cm1,11,rerun
+No target head samples,NASA/cm1,11,rerun
+No source head samples,NASA/cm1,29,rerun
+SAIR-HDP,NASA/cm1,29,rerun
+Logistic boundary,NASA/cm1,11,rerun
+No target head samples,NASA/cm1,29,rerun
+Logistic boundary,NASA/cm1,29,rerun
+No source head samples,NASA/cm1,42,rerun
+SAIR-HDP,NASA/cm1,42,rerun
+No target head samples,NASA/cm1,42,rerun
+No source head samples,NASA/mw1,11,rerun
+SAIR-HDP,NASA/mw1,11,rerun
+Logistic boundary,NASA/cm1,42,rerun
+No target head samples,NASA/mw1,11,rerun
+Logistic boundary,NASA/mw1,11,rerun
+No source head samples,NASA/mw1,29,rerun
+SAIR-HDP,NASA/mw1,29,rerun
+No target head samples,NASA/mw1,29,rerun
+No source head samples,NASA/mw1,42,rerun
+Logistic boundary,NASA/mw1,29,rerun
+SAIR-HDP,NASA/mw1,42,rerun
+No target head samples,NASA/mw1,42,rerun
+No source head samples,NASA/PC1,11,rerun
+Logistic boundary,NASA/mw1,42,rerun
+SAIR-HDP,NASA/PC1,11,rerun
+No target head samples,NASA/PC1,11,rerun
+No source head samples,NASA/PC1,29,rerun
+SAIR-HDP,NASA/PC1,29,rerun
+No target head samples,NASA/PC1,29,rerun
+Logistic boundary,NASA/PC1,11,rerun
+Logistic boundary,NASA/PC1,29,rerun
+No source head samples,NASA/PC1,42,rerun
+SAIR-HDP,NASA/PC1,42,rerun
+No target head samples,NASA/PC1,42,rerun
+Logistic boundary,NASA/PC1,42,rerun
+No source head samples,NASA/PC3,11,rerun
+SAIR-HDP,NASA/PC3,11,rerun
+Logistic boundary,NASA/PC3,11,rerun
+No target head samples,NASA/PC3,11,rerun
+No source head samples,NASA/PC3,29,rerun
+SAIR-HDP,NASA/PC3,29,rerun
+Logistic boundary,NASA/PC3,29,rerun
+No target head samples,NASA/PC3,29,rerun
+No source head samples,NASA/PC3,42,rerun
+SAIR-HDP,NASA/PC3,42,rerun
+Logistic boundary,NASA/PC3,42,rerun
+No target head samples,NASA/PC3,42,rerun
+No source head samples,NASA/PC4,11,rerun
+SAIR-HDP,NASA/PC4,11,rerun
+No target head samples,NASA/PC4,11,rerun
+Logistic boundary,NASA/PC4,11,rerun
+No source head samples,NASA/PC4,29,rerun
+SAIR-HDP,NASA/PC4,29,rerun
+Logistic boundary,NASA/PC4,29,rerun
+No target head samples,NASA/PC4,29,rerun
+No source head samples,NASA/PC4,42,rerun
+SAIR-HDP,NASA/PC4,42,rerun
+No target head samples,NASA/PC4,42,rerun
+No source head samples,PROMISE/ant-1.3,11,rerun
+Logistic boundary,NASA/PC4,42,rerun
+SAIR-HDP,PROMISE/ant-1.3,11,rerun
+No target head samples,PROMISE/ant-1.3,11,rerun
+Logistic boundary,PROMISE/ant-1.3,11,rerun
+No source head samples,PROMISE/ant-1.3,29,rerun
+SAIR-HDP,PROMISE/ant-1.3,29,rerun
+Logistic boundary,PROMISE/ant-1.3,29,rerun
+No target head samples,PROMISE/ant-1.3,29,rerun
+No source head samples,PROMISE/ant-1.3,42,rerun
+SAIR-HDP,PROMISE/ant-1.3,42,rerun
+No target head samples,PROMISE/ant-1.3,42,rerun
+Logistic boundary,PROMISE/ant-1.3,42,rerun
+No source head samples,PROMISE/camel-1.6,11,rerun
+SAIR-HDP,PROMISE/camel-1.6,11,rerun
+No target head samples,PROMISE/camel-1.6,11,rerun
+No source head samples,PROMISE/camel-1.6,29,rerun
+SAIR-HDP,PROMISE/camel-1.6,29,rerun
+No target head samples,PROMISE/camel-1.6,29,rerun
+No source head samples,PROMISE/camel-1.6,42,rerun
+Logistic boundary,PROMISE/camel-1.6,11,rerun
+Logistic boundary,PROMISE/camel-1.6,29,rerun
+SAIR-HDP,PROMISE/camel-1.6,42,rerun
+No target head samples,PROMISE/camel-1.6,42,rerun
+No source head samples,PROMISE/ivy-2.0,11,rerun
+SAIR-HDP,PROMISE/ivy-2.0,11,rerun
+No target head samples,PROMISE/ivy-2.0,11,rerun
+Logistic boundary,PROMISE/ivy-2.0,11,rerun
+Logistic boundary,PROMISE/camel-1.6,42,rerun
+No source head samples,PROMISE/ivy-2.0,29,rerun
+SAIR-HDP,PROMISE/ivy-2.0,29,rerun
+No target head samples,PROMISE/ivy-2.0,29,rerun
+Logistic boundary,PROMISE/ivy-2.0,29,rerun
+No source head samples,PROMISE/ivy-2.0,42,rerun
+SAIR-HDP,PROMISE/ivy-2.0,42,rerun
+No target head samples,PROMISE/ivy-2.0,42,rerun
+Logistic boundary,PROMISE/ivy-2.0,42,rerun
+No source head samples,PROMISE/jedit-4.1,11,rerun
+SAIR-HDP,PROMISE/jedit-4.1,11,rerun
+No target head samples,PROMISE/jedit-4.1,11,rerun
+No source head samples,PROMISE/jedit-4.1,29,rerun
+SAIR-HDP,PROMISE/jedit-4.1,29,rerun
+No target head samples,PROMISE/jedit-4.1,29,rerun
+Logistic boundary,PROMISE/jedit-4.1,11,rerun
+No source head samples,PROMISE/jedit-4.1,42,rerun
+SAIR-HDP,PROMISE/jedit-4.1,42,rerun
+No target head samples,PROMISE/jedit-4.1,42,rerun
+No source head samples,PROMISE/poi-2.0,11,rerun
+Logistic boundary,PROMISE/jedit-4.1,29,rerun
+SAIR-HDP,PROMISE/poi-2.0,11,rerun
+No target head samples,PROMISE/poi-2.0,11,rerun
+Logistic boundary,PROMISE/poi-2.0,11,rerun
+Logistic boundary,PROMISE/jedit-4.1,42,rerun
+No source head samples,PROMISE/poi-2.0,29,rerun
+SAIR-HDP,PROMISE/poi-2.0,29,rerun
+No target head samples,PROMISE/poi-2.0,29,rerun
+Logistic boundary,PROMISE/poi-2.0,29,rerun
+No source head samples,PROMISE/poi-2.0,42,rerun
+SAIR-HDP,PROMISE/poi-2.0,42,rerun
+No target head samples,PROMISE/poi-2.0,42,rerun
+Logistic boundary,PROMISE/poi-2.0,42,rerun
+No source head samples,PROMISE/prop-6,11,rerun
+SAIR-HDP,PROMISE/prop-6,11,rerun
+No target head samples,PROMISE/prop-6,11,rerun
+Logistic boundary,PROMISE/prop-6,11,rerun
+No source head samples,PROMISE/prop-6,29,rerun
+SAIR-HDP,PROMISE/prop-6,29,rerun
+No target head samples,PROMISE/prop-6,29,rerun
+Logistic boundary,PROMISE/prop-6,29,rerun
+No source head samples,PROMISE/prop-6,42,rerun
+SAIR-HDP,PROMISE/prop-6,42,rerun
+No target head samples,PROMISE/prop-6,42,rerun
+Logistic boundary,PROMISE/prop-6,42,rerun
+No source head samples,PROMISE/synapse-1.2,11,rerun
+SAIR-HDP,PROMISE/synapse-1.2,11,rerun
+No target head samples,PROMISE/synapse-1.2,11,rerun
+No source head samples,PROMISE/synapse-1.2,29,rerun
+SAIR-HDP,PROMISE/synapse-1.2,29,rerun
+Logistic boundary,PROMISE/synapse-1.2,11,rerun
+No target head samples,PROMISE/synapse-1.2,29,rerun
+No source head samples,PROMISE/synapse-1.2,42,rerun
+SAIR-HDP,PROMISE/synapse-1.2,42,rerun
+No target head samples,PROMISE/synapse-1.2,42,rerun
+Logistic boundary,PROMISE/synapse-1.2,29,rerun
+No source head samples,PROMISE/tomcat,11,rerun
+SAIR-HDP,PROMISE/tomcat,11,rerun
+No target head samples,PROMISE/tomcat,11,rerun
+Logistic boundary,PROMISE/tomcat,11,rerun
+No source head samples,PROMISE/tomcat,29,rerun
+SAIR-HDP,PROMISE/tomcat,29,rerun
+Logistic boundary,PROMISE/synapse-1.2,42,rerun
+No target head samples,PROMISE/tomcat,29,rerun
+No source head samples,PROMISE/tomcat,42,rerun
+Logistic boundary,PROMISE/tomcat,29,rerun
+SAIR-HDP,PROMISE/tomcat,42,rerun
+No target head samples,PROMISE/tomcat,42,rerun
+Logistic boundary,PROMISE/tomcat,42,rerun
+No source head samples,PROMISE/velocity-1.6,11,rerun
+SAIR-HDP,PROMISE/velocity-1.6,11,rerun
+No target head samples,PROMISE/velocity-1.6,11,rerun
+No source head samples,PROMISE/velocity-1.6,29,rerun
+SAIR-HDP,PROMISE/velocity-1.6,29,rerun
+No target head samples,PROMISE/velocity-1.6,29,rerun
+Logistic boundary,PROMISE/velocity-1.6,11,rerun
+Logistic boundary,PROMISE/velocity-1.6,29,rerun
+No source head samples,PROMISE/velocity-1.6,42,rerun
+SAIR-HDP,PROMISE/velocity-1.6,42,rerun
+No target head samples,PROMISE/velocity-1.6,42,rerun
+No source head samples,PROMISE/xalan-2.4,11,rerun
+SAIR-HDP,PROMISE/xalan-2.4,11,rerun
+No target head samples,PROMISE/xalan-2.4,11,rerun
+Logistic boundary,PROMISE/xalan-2.4,11,rerun
+No source head samples,PROMISE/xalan-2.4,29,rerun
+Logistic boundary,PROMISE/velocity-1.6,42,rerun
+SAIR-HDP,PROMISE/xalan-2.4,29,rerun
+No target head samples,PROMISE/xalan-2.4,29,rerun
+No source head samples,PROMISE/xalan-2.4,42,rerun
+SAIR-HDP,PROMISE/xalan-2.4,42,rerun
+Logistic boundary,PROMISE/xalan-2.4,29,rerun
+No target head samples,PROMISE/xalan-2.4,42,rerun
+No source head samples,JIRA/activemq-5.0.0,11,rerun
+SAIR-HDP,JIRA/activemq-5.0.0,11,rerun
+Logistic boundary,PROMISE/xalan-2.4,42,rerun
+No target head samples,JIRA/activemq-5.0.0,11,rerun
+No source head samples,JIRA/activemq-5.0.0,29,rerun
+SAIR-HDP,JIRA/activemq-5.0.0,29,rerun
+No target head samples,JIRA/activemq-5.0.0,29,rerun
+Logistic boundary,JIRA/activemq-5.0.0,11,rerun
+No source head samples,JIRA/activemq-5.0.0,42,rerun
+SAIR-HDP,JIRA/activemq-5.0.0,42,rerun
+No target head samples,JIRA/activemq-5.0.0,42,rerun
+Logistic boundary,JIRA/activemq-5.0.0,42,rerun
+No source head samples,JIRA/derby-10.5.1.1,11,rerun
+SAIR-HDP,JIRA/derby-10.5.1.1,11,rerun
+No target head samples,JIRA/derby-10.5.1.1,11,rerun
+Logistic boundary,JIRA/activemq-5.0.0,29,rerun
+No source head samples,JIRA/derby-10.5.1.1,29,rerun
+SAIR-HDP,JIRA/derby-10.5.1.1,29,rerun
+Logistic boundary,JIRA/derby-10.5.1.1,11,rerun
+No target head samples,JIRA/derby-10.5.1.1,29,rerun
+Logistic boundary,JIRA/derby-10.5.1.1,29,rerun
+No source head samples,JIRA/derby-10.5.1.1,42,rerun
+SAIR-HDP,JIRA/derby-10.5.1.1,42,rerun
+No target head samples,JIRA/derby-10.5.1.1,42,rerun
+Logistic boundary,JIRA/derby-10.5.1.1,42,rerun
+No source head samples,JIRA/groovy-1_6_BETA_1,11,rerun
+SAIR-HDP,JIRA/groovy-1_6_BETA_1,11,rerun
+No target head samples,JIRA/groovy-1_6_BETA_1,11,rerun
+Logistic boundary,JIRA/groovy-1_6_BETA_1,11,rerun
+No source head samples,JIRA/groovy-1_6_BETA_1,29,rerun
+SAIR-HDP,JIRA/groovy-1_6_BETA_1,29,rerun
+No target head samples,JIRA/groovy-1_6_BETA_1,29,rerun
+No source head samples,JIRA/groovy-1_6_BETA_1,42,rerun
+SAIR-HDP,JIRA/groovy-1_6_BETA_1,42,rerun
+No target head samples,JIRA/groovy-1_6_BETA_1,42,rerun
+Logistic boundary,JIRA/groovy-1_6_BETA_1,29,rerun
+Logistic boundary,JIRA/groovy-1_6_BETA_1,42,rerun
+No source head samples,JIRA/hbase-0.94.0,11,rerun
+SAIR-HDP,JIRA/hbase-0.94.0,11,rerun
+Logistic boundary,JIRA/hbase-0.94.0,11,rerun
+No target head samples,JIRA/hbase-0.94.0,11,rerun
+No source head samples,JIRA/hbase-0.94.0,29,rerun
+SAIR-HDP,JIRA/hbase-0.94.0,29,rerun
+No target head samples,JIRA/hbase-0.94.0,29,rerun
+Logistic boundary,JIRA/hbase-0.94.0,29,rerun
+No source head samples,JIRA/hbase-0.94.0,42,rerun
+SAIR-HDP,JIRA/hbase-0.94.0,42,rerun
+Logistic boundary,JIRA/hbase-0.94.0,42,rerun
+No target head samples,JIRA/hbase-0.94.0,42,rerun
+No source head samples,JIRA/hive-0.9.0,11,rerun
+SAIR-HDP,JIRA/hive-0.9.0,11,rerun
+Logistic boundary,JIRA/hive-0.9.0,11,rerun
+No target head samples,JIRA/hive-0.9.0,11,rerun
+No source head samples,JIRA/hive-0.9.0,29,rerun
+SAIR-HDP,JIRA/hive-0.9.0,29,rerun
+Logistic boundary,JIRA/hive-0.9.0,29,rerun
+No target head samples,JIRA/hive-0.9.0,29,rerun
+No source head samples,JIRA/hive-0.9.0,42,rerun
+SAIR-HDP,JIRA/hive-0.9.0,42,rerun
+Logistic boundary,JIRA/hive-0.9.0,42,rerun
+No target head samples,JIRA/hive-0.9.0,42,rerun
+No source head samples,DVG/activemq-5.1.0,11,rerun
+SAIR-HDP,DVG/activemq-5.1.0,11,rerun
+No target head samples,DVG/activemq-5.1.0,11,rerun
+No source head samples,DVG/activemq-5.1.0,29,rerun
+SAIR-HDP,DVG/activemq-5.1.0,29,rerun
+No target head samples,DVG/activemq-5.1.0,29,rerun
+Logistic boundary,DVG/activemq-5.1.0,29,rerun
+No source head samples,DVG/activemq-5.1.0,42,rerun
+SAIR-HDP,DVG/activemq-5.1.0,42,rerun
+No target head samples,DVG/activemq-5.1.0,42,rerun
+No source head samples,DVG/activemq-5.2.0,11,rerun
+SAIR-HDP,DVG/activemq-5.2.0,11,rerun
+No target head samples,DVG/activemq-5.2.0,11,rerun
+Logistic boundary,DVG/activemq-5.1.0,42,rerun
+SAIR-HDP,DVG/activemq-5.2.0,29,rerun
+No source head samples,DVG/activemq-5.2.0,29,rerun
+No target head samples,DVG/activemq-5.2.0,29,rerun
+SAIR-HDP,DVG/activemq-5.2.0,42,rerun
+No source head samples,DVG/activemq-5.2.0,42,rerun
+No target head samples,DVG/activemq-5.2.0,42,rerun
+Logistic boundary,DVG/activemq-5.2.0,29,rerun
+SAIR-HDP,DVG/activemq-5.3.0,11,rerun
+No source head samples,DVG/activemq-5.3.0,11,rerun
+No target head samples,DVG/activemq-5.3.0,11,rerun
+Logistic boundary,DVG/activemq-5.2.0,42,rerun
+Logistic boundary,DVG/activemq-5.1.0,11,rerun
+No source head samples,DVG/activemq-5.3.0,29,rerun
+SAIR-HDP,DVG/activemq-5.3.0,29,rerun
+Logistic boundary,DVG/activemq-5.2.0,11,rerun
+No target head samples,DVG/activemq-5.3.0,29,rerun
+No source head samples,DVG/activemq-5.3.0,42,rerun
+SAIR-HDP,DVG/activemq-5.3.0,42,rerun
+No target head samples,DVG/activemq-5.3.0,42,rerun
+Logistic boundary,DVG/activemq-5.3.0,29,rerun
+No source head samples,DVG/camel-1.4.0,11,rerun
+SAIR-HDP,DVG/camel-1.4.0,11,rerun
+No target head samples,DVG/camel-1.4.0,11,rerun
+Logistic boundary,DVG/activemq-5.3.0,11,rerun
+Logistic boundary,DVG/camel-1.4.0,11,rerun
+No source head samples,DVG/camel-1.4.0,29,rerun
+SAIR-HDP,DVG/camel-1.4.0,29,rerun
+No target head samples,DVG/camel-1.4.0,29,rerun
+Logistic boundary,DVG/camel-1.4.0,29,rerun
+No source head samples,DVG/camel-1.4.0,42,rerun
+SAIR-HDP,DVG/camel-1.4.0,42,rerun
+Logistic boundary,DVG/camel-1.4.0,42,rerun
+No target head samples,DVG/camel-1.4.0,42,rerun
+No source head samples,DVG/groovy-1.6Beta2,11,rerun
+SAIR-HDP,DVG/groovy-1.6Beta2,11,rerun
+No target head samples,DVG/groovy-1.6Beta2,11,rerun
+Logistic boundary,DVG/groovy-1.6Beta2,11,rerun
+No source head samples,DVG/groovy-1.6Beta2,29,rerun
+SAIR-HDP,DVG/groovy-1.6Beta2,29,rerun
+No target head samples,DVG/groovy-1.6Beta2,29,rerun
+Logistic boundary,DVG/groovy-1.6Beta2,29,rerun
+SAIR-HDP,DVG/groovy-1.6Beta2,42,rerun
+No source head samples,DVG/groovy-1.6Beta2,42,rerun
+No target head samples,DVG/groovy-1.6Beta2,42,rerun
+Logistic boundary,DVG/activemq-5.3.0,42,rerun
+No source head samples,DVG/jruby-1.1,11,rerun
+Logistic boundary,DVG/groovy-1.6Beta2,42,rerun
+SAIR-HDP,DVG/jruby-1.1,11,rerun
+No target head samples,DVG/jruby-1.1,11,rerun
+Logistic boundary,DVG/jruby-1.1,11,rerun
+No source head samples,DVG/jruby-1.1,29,rerun
+SAIR-HDP,DVG/jruby-1.1,29,rerun
+No target head samples,DVG/jruby-1.1,29,rerun
+Logistic boundary,DVG/jruby-1.1,29,rerun
+No source head samples,DVG/jruby-1.1,42,rerun
+SAIR-HDP,DVG/jruby-1.1,42,rerun
+No target head samples,DVG/jruby-1.1,42,rerun
+No source head samples,DVG/jruby-1.4.0,11,rerun
+Logistic boundary,DVG/jruby-1.1,42,rerun
+SAIR-HDP,DVG/jruby-1.4.0,11,rerun
+No target head samples,DVG/jruby-1.4.0,11,rerun
+Logistic boundary,DVG/jruby-1.4.0,11,rerun
+No source head samples,DVG/jruby-1.4.0,29,rerun
+SAIR-HDP,DVG/jruby-1.4.0,29,rerun
+Logistic boundary,DVG/jruby-1.4.0,29,rerun
+No target head samples,DVG/jruby-1.4.0,29,rerun
+No source head samples,DVG/jruby-1.4.0,42,rerun
+SAIR-HDP,DVG/jruby-1.4.0,42,rerun
+No target head samples,DVG/jruby-1.4.0,42,rerun
+Logistic boundary,DVG/jruby-1.4.0,42,rerun
+No source head samples,DVG/lucene-2.3.0,11,rerun
+SAIR-HDP,DVG/lucene-2.3.0,11,rerun
+Logistic boundary,DVG/lucene-2.3.0,11,rerun
+No target head samples,DVG/lucene-2.3.0,11,rerun
+No source head samples,DVG/lucene-2.3.0,29,rerun
+SAIR-HDP,DVG/lucene-2.3.0,29,rerun
+No target head samples,DVG/lucene-2.3.0,29,rerun
+Logistic boundary,DVG/lucene-2.3.0,29,rerun
+No source head samples,DVG/lucene-2.3.0,42,rerun
+SAIR-HDP,DVG/lucene-2.3.0,42,rerun
+Logistic boundary,DVG/lucene-2.3.0,42,rerun
+No target head samples,DVG/lucene-2.3.0,42,rerun
+No source head samples,DVG/lucene-2.9.0,11,rerun
+SAIR-HDP,DVG/lucene-2.9.0,11,rerun
+No target head samples,DVG/lucene-2.9.0,11,rerun
+Logistic boundary,DVG/lucene-2.9.0,11,rerun
+No source head samples,DVG/lucene-2.9.0,29,rerun
+Logistic boundary,DVG/lucene-2.9.0,29,rerun
+SAIR-HDP,DVG/lucene-2.9.0,29,rerun
+No target head samples,DVG/lucene-2.9.0,29,rerun
+No source head samples,DVG/lucene-2.9.0,42,rerun
+SAIR-HDP,DVG/lucene-2.9.0,42,rerun
+Logistic boundary,DVG/lucene-2.9.0,42,rerun
+No target head samples,DVG/lucene-2.9.0,42,rerun
