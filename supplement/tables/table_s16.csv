@@ -1,0 +1,7 @@
+﻿Control,Metric,N,Mean delta,95% bootstrap interval
+No source head samples,AUC,29,0.0010,"[-0.0034, +0.0051]"
+No source head samples,G-Mean,29,0.0020,"[-0.0078, +0.0126]"
+No source head samples,F1,29,-0.0010,"[-0.0092, +0.0071]"
+No source head samples,Precision,29,0.0005,"[-0.0092, +0.0096]"
+No source head samples,Recall,29,-0.0036,"[-0.0156, +0.0087]"
+No source head samples,Pf,29,-0.0049,"[-0.0111, +0.0015]"

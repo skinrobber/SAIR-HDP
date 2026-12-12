@@ -1,5 +1,21 @@
 # Supplementary material
 
+## Current manuscript evidence
+
+The [online manuscript supplement](manuscript_support.md) provides Tables S1-S19,
+the complete comparison results and protocol notes. Each table has a downloadable
+CSV in `tables/`. The current RQ5 controls appear in this order: **No target head
+samples**, **No ensemble aggregation**, **Logistic boundary**. Earlier component
+checks are included rather than discarded. `manuscript_tables_manifest.json`
+records exact exports and hashes. No separate supplementary Word file is needed.
+
+## Original reference-package documentation
+
+The documentation below describes the original 480-case reference package,
+including its historical source-row-removal control. The current manuscript's
+ensemble-removal results and additional component checks are in the online
+manuscript supplement linked above; they are not part of that original archive.
+
 SAIR-HDP and its three manuscript ablations use a fixed inventory of 40 releases and 29 software systems.
 
 - [Evaluation protocol](#evaluation-protocol)
@@ -98,7 +114,7 @@ This is an eight-case retraining check alongside full saved-result verification.
 
 `results/reference/raw_results.csv` has one row per method, target release and seed. `calibration` is always `pipeline_crossfit`; `label_budget` is 0.2 and `source_scope` is `system`. It records the threshold, counts, six metrics, Pd (equal to recall) and the confusion-matrix cells. Reference runtime measurements were omitted because they depend on the original execution machine.
 
-Each case is stored at `cases/<group>__<release>/<seed>/<method_with_underscores>/`.
+The detailed records are distributed in `results/reference/cases.zip`. Within the archive, each case is stored at `cases/<group>__<release>/<seed>/<method_with_underscores>/`. Extracting the ZIP into `results/reference/` restores that directory structure. The archive changes packaging only; the prediction, fold and fit files retain their original bytes.
 
 | File | Fields |
 | --- | --- |
