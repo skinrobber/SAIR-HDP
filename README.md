@@ -51,6 +51,4 @@ python main.py --report-only results/reference --output runs/reference_tables
 | `results/reference/` | Recorded case metrics, predictions, folds and fit records |
 | `supplement/` | Technical supplement and metric audits |
 
-The system-macro SAIR-HDP reference scores are AUC 0.7797, G-Mean 0.6456, F1 0.4867, precision 0.4384, recall 0.5612 and Pf 0.1895. Average seeds within each release, then releases within each software system, then systems. Averaging all test observations or all releases directly gives a different estimand.
-
 See [the supplement](supplement/README.md) for the full protocol and the limits of these developmental results.
